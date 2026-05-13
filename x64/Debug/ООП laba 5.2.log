@@ -1,0 +1,40 @@
+﻿  handlers.cpp
+  perimeter.cpp
+C:\Users\LeGiOn\Desktop\палітєх\ООП laba 5.2\ООП laba 5.2\perimeter.h(9,31): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file 'perimeter.cpp')
+  
+C:\Users\LeGiOn\Desktop\палітєх\ООП laba 5.2\ООП laba 5.2\perimeter.h(12,31): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file 'perimeter.cpp')
+  
+C:\Users\LeGiOn\Desktop\палітєх\ООП laba 5.2\ООП laba 5.2\perimeter.h(15,31): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file 'perimeter.cpp')
+  
+C:\Users\LeGiOn\Desktop\палітєх\ООП laba 5.2\ООП laba 5.2\perimeter.h(18,31): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file 'perimeter.cpp')
+  
+C:\Users\LeGiOn\Desktop\палітєх\ООП laba 5.2\ООП laba 5.2\perimeter.h(21,31): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file 'perimeter.cpp')
+  
+C:\Users\LeGiOn\Desktop\палітєх\ООП laba 5.2\ООП laba 5.2\perimeter.cpp(19,31): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+C:\Users\LeGiOn\Desktop\палітєх\ООП laba 5.2\ООП laba 5.2\perimeter.cpp(26,31): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+C:\Users\LeGiOn\Desktop\палітєх\ООП laba 5.2\ООП laba 5.2\perimeter.cpp(33,31): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+C:\Users\LeGiOn\Desktop\палітєх\ООП laba 5.2\ООП laba 5.2\perimeter.cpp(40,31): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+C:\Users\LeGiOn\Desktop\палітєх\ООП laba 5.2\ООП laba 5.2\perimeter.cpp(47,31): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  Source.cpp
+C:\Users\LeGiOn\Desktop\палітєх\ООП laba 5.2\ООП laba 5.2\perimeter.h(9,31): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file 'Source.cpp')
+  
+C:\Users\LeGiOn\Desktop\палітєх\ООП laba 5.2\ООП laba 5.2\perimeter.h(12,31): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file 'Source.cpp')
+  
+C:\Users\LeGiOn\Desktop\палітєх\ООП laba 5.2\ООП laba 5.2\perimeter.h(15,31): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file 'Source.cpp')
+  
+C:\Users\LeGiOn\Desktop\палітєх\ООП laba 5.2\ООП laba 5.2\perimeter.h(18,31): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file 'Source.cpp')
+  
+C:\Users\LeGiOn\Desktop\палітєх\ООП laba 5.2\ООП laba 5.2\perimeter.h(21,31): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file 'Source.cpp')
+  
+  Generating Code...
+  ООП laba 5.2.vcxproj -> C:\Users\LeGiOn\Desktop\палітєх\ООП laba 5.2\x64\Debug\ООП laba 5.2.exe
